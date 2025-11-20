@@ -1,0 +1,37 @@
+.searchContainer {
+    margin-bottom: 2rem;
+}
+
+.searchBox {
+    max-width: 500px;
+    margin: 0 auto;
+}
+
+.searchInput {
+    width: 100%;
+    padding: 1rem 1.5rem;
+    font-size: 1.1rem;
+    background: #2d3748;
+    border: 2px solid #4a5568;
+    border-radius: 50px;
+    color: #ffffff;
+    outline: none;
+    transition: all 0.3s ease;
+}
+
+.searchInput:focus {
+    border-color: #4ecdc4;
+    box-shadow: 0 0 0 3px rgba(78, 205, 196, 0.1);
+}
+
+.searchInput::placeholder {
+    color: #a0aec0;
+}
+
+/* Адаптивность */
+@media (max-width: 768px) {
+    .searchInput {
+        padding: 0.8rem 1.2rem;
+        font-size: 1rem;
+    }
+}
